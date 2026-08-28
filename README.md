@@ -43,4 +43,4 @@ Live2D 模型与官方 SDK 请遵守 Live2D 相应许可；请勿传播未授权
 
 ## 版本与下载
 
-请始终以 [Releases](https://gitee.com/Xiao-north/system-pet/releases) 页面的最新发行版为准。
+请始终以 [Releases](https://github.com/Xiaonorth/Systempet/releases) 页面的最新发行版为准。
